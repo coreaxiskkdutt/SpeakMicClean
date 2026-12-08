@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SpeakMicClean</string>
+    <string name="widget_description">Lancer un nettoyage d\'un geste</string>
+
+    <string name="mode_water_eject">Éjection d\'eau</string>
+    <string name="mode_water_eject_description">Tonalité de 165 Hz pour chasser les gouttes d\'eau</string>
+    <string name="mode_dust_clean">Nettoyage poussière</string>
+    <string name="mode_dust_clean_description">Balayage de 300 à 800 Hz avec vibrations pulsées</string>
+    <string name="mode_deep_clean">Nettoyage en profondeur</string>
+    <string name="mode_deep_clean_description">Balayage multi-fréquences pour un nettoyage complet</string>
+    <string name="mode_custom">Personnalisé</string>
+    <string name="mode_custom_description">Votre fréquence, durée et intensité</string>
+
+    <string name="status_ready">Prêt</string>
+    <string name="choose_mode">Choisir un mode</string>
+    <string name="action_start">Démarrer</string>
+    <string name="action_start_with_duration">Démarrer · %1$s</string>
+    <string name="action_stop">Arrêter</string>
+    <string name="time_remaining">restant</string>
+
+    <string name="custom_settings">Réglages personnalisés</string>
+    <string name="custom_frequency">Fréquence</string>
+    <string name="custom_duration">Durée</string>
+    <string name="custom_intensity">Intensité de vibration</string>
+    <string name="frequency_value">%1$d Hz</string>
+    <string name="duration_value">%1$d s</string>
+    <string name="percent_value">%1$d %%</string>
+
+    <string name="safety_reminder">Posez le téléphone face vers le bas sur une surface dure. Arrêtez immédiatement si le son devient déformé.</string>
+
+    <string name="settings_title">Réglages</string>
+    <string name="back">Retour</string>
+    <string name="section_appearance">Apparence</string>
+    <string name="section_language">Langue</string>
+    <string name="section_history">Historique</string>
+    <string name="section_about">À propos</string>
+    <string name="theme_system">Par défaut du système</string>
+    <string name="theme_light">Clair</string>
+    <string name="theme_dark">Sombre</string>
+    <string name="language_system">Par défaut du système</string>
+    <string name="language_english">English</string>
+    <string name="language_french">Français</string>
+    <string name="history_empty">Aucune session pour le moment</string>
+    <string name="history_clear">Effacer l\'historique</string>
+    <string name="history_completed">Terminée</string>
+    <string name="history_stopped">Arrêtée avant la fin</string>
+
+    <string name="about_version">Version %1$s</string>
+    <string name="about_precautions">Précautions</string>
+    <string name="precaution_damaged">Ne pas utiliser si le haut-parleur est visiblement endommagé ou déjà déformé.</string>
+    <string name="precaution_external">Ne pas utiliser lorsque des haut-parleurs externes sont connectés.</string>
+    <string name="precaution_pacemaker">Les personnes porteuses d\'un stimulateur cardiaque doivent consulter un médecin avant utilisation.</string>
+    <string name="precaution_duration">Commencez par des durées courtes et arrêtez si le son se dégrade.</string>
+    <string name="precaution_frequency">Ne lancez pas de cycle plus d\'une fois tous les quelques jours.</string>
+    <string name="precaution_volume">Le volume média est augmenté pendant un cycle puis rétabli.</string>
+    <string name="copyright">© 2026 SpeakMicClean. Tous droits réservés.</string>
+
+    <string name="notification_channel_name">Sessions de nettoyage</string>
+    <string name="notification_channel_description">Progression d\'un cycle de nettoyage en cours</string>
+    <string name="notification_title">Nettoyage : %1$s</string>
+    <string name="notification_text">%1$s restant</string>
+</resources>

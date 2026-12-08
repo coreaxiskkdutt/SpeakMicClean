@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SpeakMicClean</string>
+    <string name="widget_description">Start a cleaning cycle in one tap</string>
+
+    <string name="mode_water_eject">Water Eject</string>
+    <string name="mode_water_eject_description">165 Hz tone to clear water droplets</string>
+    <string name="mode_dust_clean">Dust Clean</string>
+    <string name="mode_dust_clean_description">300 to 800 Hz sweep with pulsing vibration</string>
+    <string name="mode_deep_clean">Deep Clean</string>
+    <string name="mode_deep_clean_description">Multi-tone sweep for a full clean</string>
+    <string name="mode_custom">Custom</string>
+    <string name="mode_custom_description">Your own frequency, duration and intensity</string>
+
+    <string name="status_ready">Ready</string>
+    <string name="choose_mode">Choose a mode</string>
+    <string name="action_start">Start</string>
+    <string name="action_start_with_duration">Start · %1$s</string>
+    <string name="action_stop">Stop</string>
+    <string name="time_remaining">remaining</string>
+
+    <string name="custom_settings">Custom settings</string>
+    <string name="custom_frequency">Frequency</string>
+    <string name="custom_duration">Duration</string>
+    <string name="custom_intensity">Vibration intensity</string>
+    <string name="frequency_value">%1$d Hz</string>
+    <string name="duration_value">%1$d s</string>
+    <string name="percent_value">%1$d%%</string>
+
+    <string name="safety_reminder">Keep the speaker facing down on a hard surface. Stop immediately if the sound becomes distorted.</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="back">Back</string>
+    <string name="section_appearance">Appearance</string>
+    <string name="section_language">Language</string>
+    <string name="section_history">History</string>
+    <string name="section_about">About</string>
+    <string name="theme_system">System default</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="language_system">System default</string>
+    <string name="language_english">English</string>
+    <string name="language_french">Français</string>
+    <string name="history_empty">No cleaning sessions yet</string>
+    <string name="history_clear">Clear history</string>
+    <string name="history_completed">Completed</string>
+    <string name="history_stopped">Stopped early</string>
+
+    <string name="about_version">Version %1$s</string>
+    <string name="about_precautions">Precautions</string>
+    <string name="precaution_damaged">Do not use if the speaker is visibly damaged or already distorted.</string>
+    <string name="precaution_external">Do not use while external speakers are connected.</string>
+    <string name="precaution_pacemaker">People with a pacemaker should consult a doctor before use.</string>
+    <string name="precaution_duration">Start with short durations and stop if the speaker sounds worse.</string>
+    <string name="precaution_frequency">Run a cycle no more than once every few days.</string>
+    <string name="precaution_volume">Media volume is raised during a cycle and restored afterwards.</string>
+    <string name="copyright">© 2026 SpeakMicClean. All rights reserved.</string>
+
+    <string name="notification_channel_name">Cleaning sessions</string>
+    <string name="notification_channel_description">Progress of an active cleaning cycle</string>
+    <string name="notification_title">Cleaning: %1$s</string>
+    <string name="notification_text">%1$s remaining</string>
+</resources>
